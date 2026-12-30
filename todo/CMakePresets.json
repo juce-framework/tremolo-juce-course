@@ -51,6 +51,12 @@
       }
     },
     {
+      "name": "vs26",
+      "inherits": "vs",
+      "generator": "Visual Studio 18 2026",
+      "binaryDir": "vs26-build"
+    },
+    {
       "name": "xcode",
       "generator": "Xcode",
       "binaryDir": "xcode-build"
@@ -76,6 +82,10 @@
     {
       "name": "vs",
       "configurePreset": "vs"
+    },
+    {
+      "name": "vs26",
+      "configurePreset": "vs26"
     },
     {
       "name": "xcode",
@@ -107,6 +117,11 @@
       "inherits": "default-with-tests",
       "configurePreset": "vs",
       "configuration": "Debug"
+    },
+    {
+      "name": "vs26",
+      "inherits": "vs",
+      "configurePreset": "vs26"
     },
     {
       "name": "xcode",

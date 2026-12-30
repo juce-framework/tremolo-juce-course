@@ -89,13 +89,13 @@ jobs:
 
     - name: Configure CMake
       working-directory: ${{ github.workspace }}/complete
-      run: cmake --preset vs
+      run: cmake --preset vs26
 
     - name: Build
       working-directory: ${{ github.workspace }}/complete
-      run: cmake --build --preset vs --config ${{ matrix.config }}
+      run: cmake --build --preset vs26 --config ${{ matrix.config }}
 
     - name: Test
       working-directory: ${{ github.workspace }}/complete
-      run: ctest --preset vs -C ${{ matrix.config }}
+      run: ctest --preset vs26 -C ${{ matrix.config }}
 
